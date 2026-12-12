@@ -14,7 +14,7 @@
 | cre-research-plan.md | 研究计划 | 手动迭代 |
 | competitors.md | 竞对清单（分类/抢哪块预算/AI实践/证据等级），随四维情报每周更新 | 每周五 |
 | news/YYYY-MM-DD.md | 四维情报日报：行业能力 / 客户需求 / 竞对应用 / OPC 机会（cron cre-ai-news-daily，每天 06:00，北京时间） | 每日 |
-| 4dim/YYYY-WW.md | 四维情报周报：行业能力 / 客户需求 / 竞对应用 / OPC 机会（cron cre-ai-weekly，每周五 21:00，北京时间） | 每周五 |
+| 4dim/YYYY-WW.md | 四维情报周报：行业能力 / 客户需求 / 竞对应用 / OPC 机会（cron cre-ai-weekly，每周五 21:00，北京时间） | 已于 2026-12-12 停用（任务 cre-ai-weekly 保留但禁用，不再生成与推送） |
 | weekly/ | （已废弃的旧周报路径，保留历史） | - |
 
 ## 四维框架（Jason 定，2026-11-20 明确日报、周报共用口径）
